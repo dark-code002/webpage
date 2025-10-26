@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="ThriftVally - India's premier verified thrift marketplace. Connecting thrivers with authentic vintage and second-hand treasures.">
+  <meta name="keywords"
+    content="thrift store India, vintage fashion, verified sellers, sustainable shopping, pre-loved items">
+  <title>ThriftVally - India's Premier Verified Thrift Marketplace</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Accessibility -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <a href="/" class="brand" aria-label="ThriftVally home">
+          <video class="logo-video" autoplay muted loop playsinline>
+            <source src="logo.webm" type="video/webm" />
+            Your browser does not support the video tag.
+          </video>
+        </a>
+
+        <ul class="nav-menu" role="navigation" aria-label="Primary">
+          <li><a href="#home" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="#shops" class="nav-link">Shops</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#deals" class="nav-link">Deals</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#sell" class="button button--ghost button--sm">
+            <i class="ri-rocket-line icon" aria-hidden="true"></i>
+            Open a Shop
+          </a>
+          <button class="btn-login">Login</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="hero-title-gradient">
+              <img src="logo.png" alt="ThriftVally logo">
+            </span>
+          </h1>
+          <p class="hero-subtitle">India’s thrift marketplace for clothes • Verified shops and sustainable finds</p>
+
+          <div class="search-container" role="search">
+            <div class="search-addon">
+              <i class="ri-map-pin-2-line"></i>
+              <label class="sr-only" for="citySelect">Select city</label>
+              <select class="city-select" id="citySelect" aria-label="Select city">
+                <option value="All India" selected>All India</option>
+                <option>Mumbai</option>
+                <option>Delhi NCR</option>
+                <option>Bengaluru</option>
+                <option>Hyderabad</option>
+                <option>Chennai</option>
+                <option>Pune</option>
+                <option>Kolkata</option>
+              </select>
+            </div>
+
+            <i class="ri-search-line search-icon" aria-hidden="true"></i>
+            <input type="search" class="search-input" placeholder="Search for trendy thrift items..."
+              aria-label="Search thrift items" autocomplete="off" autocorrect="off" autocapitalize="off"
+              spellcheck="false">
+            <button class="search-button" aria-label="Search">
+              <i class="ri-search-line"></i>
+            </button>
+            <!-- JS injects suggestions here -->
+          </div>
+
+          <div class="search-chips" aria-label="Quick search">
+            <button class="chip" data-query="Oversized tees">Oversized tees</button>
+            <button class="chip" data-query="Sarees">Sarees</button>
+            <button class="chip" data-query="Denim jackets">Denim jackets</button>
+            <button class="chip" data-query="Kurta sets">Kurta sets</button>
+            <button class="chip" data-query="Y2K">Y2K</button>
+            <button class="chip" data-query="Plus-size">Plus‑size</button>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#shops" class="btn btn-primary btn-browse"><i class="ri-store-3-line"></i> Browse Shops</a>
+            <a href="#sell" class="button button--ghost">
+              <i class="ri-rocket-line icon" aria-hidden="true"></i>
+              Open a Shop
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hero bottom gradient divider (outside hero so it never gets clipped) -->
+    <div class="section-seam" aria-hidden="true"></div>
+
+    <!-- Categories -->
+    <section class="categories-section" id="categories">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">Curated collections from verified thrift stores</p>
+
+        <div class="categories-grid">
+          <button class="category-card" data-category="Men">
+            <div class="category-icon"><i class="ri-t-shirt-2-line"></i></div>
+            <h3 class="category-name">Men</h3>
+            <p class="category-desc">Tees, shirts, denim</p>
+          </button>
+
+          <button class="category-card" data-category="Women">
+            <div class="category-icon"><i class="ri-women-line"></i></div>
+            <h3 class="category-name">Women</h3>
+            <p class="category-desc">Tops, dresses, co-ords</p>
+          </button>
+
+          <button class="category-card" data-category="Ethnic">
+            <div class="category-icon"><i class="ri-sparkling-2-line"></i></div>
+            <h3 class="category-name">Ethnic</h3>
+            <p class="category-desc">Sarees, kurtas, dupattas</p>
+          </button>
+
+          <button class="category-card" data-category="Streetwear">
+            <div class="category-icon"><i class="ri-fire-line"></i></div>
+            <h3 class="category-name">Streetwear</h3>
+            <p class="category-desc">Oversized, graphic</p>
+          </button>
+
+          <button class="category-card" data-category="Vintage">
+            <div class="category-icon"><i class="ri-vip-crown-line"></i></div>
+            <h3 class="category-name">Vintage</h3>
+            <p class="category-desc">Rare, Y2K, retro</p>
+          </button>
+
+          <button class="category-card" data-category="Designer">
+            <div class="category-icon"><i class="ri-star-smile-line"></i></div>
+            <h3 class="category-name">Designer</h3>
+            <p class="category-desc">Labels for less</p>
+          </button>
+
+          <button class="category-card" data-category="Kids">
+            <div class="category-icon"><i class="ri-bear-smile-line"></i></div>
+            <h3 class="category-name">Kids</h3>
+            <p class="category-desc">0–12 years</p>
+          </button>
+
+          <button class="category-card" data-category="Plus-size">
+            <div class="category-icon"><i class="ri-body-scan-line"></i></div>
+            <h3 class="category-name">Plus Size</h3>
+            <p class="category-desc">Curated fits</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Shops -->
+    <section class="trending-shops" id="shops">
+      <div class="container">
+        <h2 class="section-title">Trending Thrift Shops</h2>
+        <p class="section-subtitle">Discover the most popular verified stores</p>
+
+        <div class="shops-grid">
+          <article class="shop-card">
+            <div class="shop-image">
+              <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800&q=80"
+                alt="Vintage Vibes shop" loading="lazy">
+            </div>
+            <div class="shop-content">
+              <h3 class="shop-title">Vintage Vibes</h3>
+              <p class="shop-description">Mumbai • Unique finds from the 80s & 90s</p>
+              <div class="shop-tags">
+                <span class="shop-tag">Denim</span>
+                <span class="shop-tag">Band Tees</span>
+                <span class="shop-tag">Accessories</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-image">
+              <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&q=80"
+                alt="Retro Revival shop" loading="lazy">
+            </div>
+            <div class="shop-content">
+              <h3 class="shop-title">Retro Revival</h3>
+              <p class="shop-description">Delhi • Curated vintage fashion</p>
+              <div class="shop-tags">
+                <span class="shop-tag">Jackets</span>
+                <span class="shop-tag">Jeans</span>
+                <span class="shop-tag">Shoes</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <div class="shop-image">
+              <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80" alt="Urban Thrift shop"
+                loading="lazy">
+            </div>
+            <div class="shop-content">
+              <h3 class="shop-title">Urban Thrift</h3>
+              <p class="shop-description">Bangalore • Street style treasures</p>
+              <div class="shop-tags">
+                <span class="shop-tag">Hoodies</span>
+                <span class="shop-tag">Pants</span>
+                <span class="shop-tag">Hats</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Spotlight -->
+    <section class="store-spotlight">
+      <div class="container">
+        <h2 class="section-title">Store Spotlight</h2>
+        <p class="section-subtitle">Meet our featured verified partners</p>
+
+        <div class="spotlight-grid">
+          <article class="spotlight-card">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80"
+              alt="Mumbai Thrift Studio" loading="lazy">
+            <div class="spotlight-info">
+              <div class="spotlight-header">
+                <h3>Mumbai Thrift Studio</h3>
+                <span class="verified-badge"><i class="ri-shield-check-line"></i> Verified</span>
+              </div>
+              <p class="spotlight-desc">Vintage, Denim core • Mumbai</p>
+              <div class="spotlight-stats">
+                <span><i class="ri-star-fill"></i> 4.8 (120+ reviews)</span>
+                <span><i class="ri-shopping-bag-line"></i> 500+ items</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spotlight-card">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&q=80" alt="Delhi Preloved Co."
+              loading="lazy">
+            <div class="spotlight-info">
+              <div class="spotlight-header">
+                <h3>Delhi Preloved Co.</h3>
+                <span class="verified-badge"><i class="ri-shield-check-line"></i> Verified</span>
+              </div>
+              <p class="spotlight-desc">Streetwear, Oversized • Delhi NCR</p>
+              <div class="spotlight-stats">
+                <span><i class="ri-star-fill"></i> 4.9 (200+ reviews)</span>
+                <span><i class="ri-shopping-bag-line"></i> 750+ items</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spotlight-card">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80"
+              alt="Bengaluru Ethnic Finds" loading="lazy">
+            <div class="spotlight-info">
+              <div class="spotlight-header">
+                <h3>Bengaluru Ethnic Finds</h3>
+                <span class="verified-badge"><i class="ri-shield-check-line"></i> Verified</span>
+              </div>
+              <p class="spotlight-desc">Sarees, Kurta sets • Bengaluru</p>
+              <div class="spotlight-stats">
+                <span><i class="ri-star-fill"></i> 4.7 (95+ reviews)</span>
+                <span><i class="ri-shopping-bag-line"></i> 400+ items</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sell With ThriftVally -->
+    <section class="sell-section" id="sell">
+      <div class="container">
+        <h2 class="section-title">Sell on ThriftVally</h2>
+        <p class="section-subtitle">Fast onboarding. Transparent fees. Built for Indian thrift stores.</p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3 class="step-title">Register Store</h3>
+            <p class="step-description">Create your account with store details, pickup address and contact.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3 class="step-title">Verify KYC</h3>
+            <p class="step-description">PAN + basic KYC. We enable trust and protect buyers and sellers.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3 class="step-title">List Products</h3>
+            <p class="step-description">Upload photos, condition, sizes, price. Bulk CSV supported (coming soon).</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">4</div>
+            <h3 class="step-title">Ship & Get Paid</h3>
+            <p class="step-description">Integrated couriers. UPI settlements within 2 days after delivery.</p>
+          </div>
+        </div>
+
+        <div class="sell-cta">
+          <button class="button">
+            <i class="ri-rocket-line icon" aria-hidden="true"></i>
+            Start Selling Today
+          </button>
+          <p class="sell-note">No listing fee during beta • Early partner perks available</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real experiences from our thrift community</p>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Found an amazing vintage denim jacket at half the price! The verification
+              system gives me confidence that I'm buying authentic pieces."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://ui-avatars.com/api/?name=Priya+Sharma&background=d4a574&color=fff" alt="Priya Sharma">
+              </div>
+              <div class="author-info">
+                <h4>Priya Sharma</h4>
+                <p>Mumbai</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"As a seller, ThriftVally made it so easy to reach customers across India. The
+              KYC process was smooth and payments are always on time!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://ui-avatars.com/api/?name=Rahul+Mehta&background=cdb390&color=fff" alt="Rahul Mehta">
+              </div>
+              <div class="author-info">
+                <h4>Rahul Mehta</h4>
+                <p>Store Owner, Delhi</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-rating">
+              <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                class="ri-star-fill"></i><i class="ri-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Love the sustainable approach! ThriftVally makes it easy to shop guilt-free
+              while looking stylish. Every purchase feels meaningful."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://ui-avatars.com/api/?name=Ananya+Reddy&background=8b7355&color=fff" alt="Ananya Reddy">
+              </div>
+              <div class="author-info">
+                <h4>Ananya Reddy</h4>
+                <p>Bangalore</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- Stats -->
+<section class="stats-section" id="stats">
+  <div class="container">
+    <!-- 3D rotor: cards orbit; faces stay front -->
+    <div class="stats-rotor">
+      <!-- Card 1 -->
+      <div class="stat-box">
+        <div class="stat-face">
+          <!-- animated blobs -->
+          <div class="face-blobs" aria-hidden="true">
+            <span class="face-blob face-blob--blue"></span>
+            <span class="face-blob face-blob--gold"></span>
+          </div>
+
+          <!-- content -->
+          <div class="stat-icon"><i class="ri-store-3-line" aria-hidden="true"></i></div>
+          <div class="stat-content">
+            <div class="stat-number" data-count="320">0</div>
+            <div class="stat-label">Verified Stores</div>
+            <div class="stat-sublabel">Across 90+ cities</div>
+          </div>
+
+          <!-- running border (hover sweep) -->
+          <span class="sweep-border" aria-hidden="true">
+            <svg class="sweep-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="sweep-path" x="1" y="1" width="98" height="98" rx="18" ry="18" pathLength="1000" />
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="stat-box">
+        <div class="stat-face">
+          <div class="face-blobs" aria-hidden="true">
+            <span class="face-blob face-blob--blue"></span>
+            <span class="face-blob face-blob--gold"></span>
+          </div>
+
+          <div class="stat-icon"><i class="ri-leaf-line" aria-hidden="true"></i></div>
+          <div class="stat-content">
+            <div class="stat-number" data-count="148000">0</div>
+            <div class="stat-label">Items Rehomed</div>
+            <div class="stat-sublabel">Keeping fashion circular</div>
+          </div>
+
+          <span class="sweep-border" aria-hidden="true">
+            <svg class="sweep-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="sweep-path" x="1" y="1" width="98" height="98" rx="18" ry="18" pathLength="1000" />
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="stat-box">
+        <div class="stat-face">
+          <div class="face-blobs" aria-hidden="true">
+            <span class="face-blob face-blob--blue"></span>
+            <span class="face-blob face-blob--gold"></span>
+          </div>
+
+          <div class="stat-icon"><i class="ri-user-heart-line" aria-hidden="true"></i></div>
+          <div class="stat-content">
+            <div class="stat-number" data-count="25000">0</div>
+            <div class="stat-label">Happy Customers</div>
+            <div class="stat-sublabel">And growing daily</div>
+          </div>
+
+          <span class="sweep-border" aria-hidden="true">
+            <svg class="sweep-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="sweep-path" x="1" y="1" width="98" height="98" rx="18" ry="18" pathLength="1000" />
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="stat-box">
+        <div class="stat-face">
+          <div class="face-blobs" aria-hidden="true">
+            <span class="face-blob face-blob--blue"></span>
+            <span class="face-blob face-blob--gold"></span>
+          </div>
+
+          <div class="stat-icon"><i class="ri-shield-check-line" aria-hidden="true"></i></div>
+          <div class="stat-content">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">KYC Verified</div>
+            <div class="stat-sublabel">Trust guaranteed</div>
+          </div>
+
+          <span class="sweep-border" aria-hidden="true">
+            <svg class="sweep-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <rect class="sweep-path" x="1" y="1" width="98" height="98" rx="18" ry="18" pathLength="1000" />
+            </svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Deals (placeholder) -->
+    <section class="deals-section" id="deals">
+      <div class="container">
+        <h2 class="section-title">Deals & Offers</h2>
+        <p class="section-subtitle">Weekly drops from verified thrift shops</p>
+        <div class="categories-grid">
+          <button class="category-card">
+            <div class="category-icon"><i class="ri-price-tag-3-line"></i></div>
+            <h3 class="category-name">Under ₹799</h3>
+            <p class="category-desc">Streetwear steals</p>
+          </button>
+          <button class="category-card">
+            <div class="category-icon"><i class="ri-sparkling-2-line"></i></div>
+            <h3 class="category-name">Festive Fits</h3>
+            <p class="category-desc">Ethnic picks</p>
+          </button>
+          <button class="category-card">
+            <div class="category-icon"><i class="ri-recycle-line"></i></div>
+            <h3 class="category-name">Sustainable</h3>
+            <p class="category-desc">Planet-friendly</p>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column footer-brand">
+          <h3 class="footer-brand-name">ThriftVally</h3>
+          <p class="footer-description">
+            India's premier destination for unique thrift finds. Connecting thrivers with the best vintage and
+            second-hand treasures across the country.
+          </p>
+          <button class="button button--pulse" id="footerRegisterbtn"><span>Register Your Shop</span></button>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shops">Browse Shops</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#deals">Deals & Offers</a></li>
+            <li><a href="#new">New Arrivals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Customer Service</h4>
+          <ul class="footer-links">
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#shipping">Shipping Policy</a></li>
+            <li><a href="#returns">Returns & Exchanges</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <h4 class="footer-social-title">Connect With Us</h4>
+        <p class="footer-social-subtitle">Follow us for the latest trends and exclusive deals</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon si-facebook" aria-label="Facebook">
+            <i class="ri-facebook-fill" aria-hidden="true"></i>
+          </a>
+          <a href="#" class="social-icon si-instagram" aria-label="Instagram">
+            <i class="ri-instagram-fill" aria-hidden="true"></i>
+          </a>
+          <a href="#" class="social-icon si-twitter" aria-label="Twitter">
+            <i class="ri-twitter-fill" aria-hidden="true"></i>
+          </a>
+          <a href="#" class="social-icon si-youtube" aria-label="YouTube">
+            <i class="ri-youtube-fill" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2023 ThriftVally. All rights reserved. Made with <span class="heart">❤️</span> for thrivers across
+          India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
